@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🌟 Event Management System Portfolio 🌟</title>
+
+<!-- Bootstrap & Font Awesome -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+<!-- GLightbox CSS for screenshot popup -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/glightbox/3.2.0/css/glightbox.min.css"/>
+
+<style>
+body { font-family: 'Segoe UI', sans-serif; background:#fefefe; }
+.navbar { background: linear-gradient(90deg,#6a11cb,#2575fc); }
+.navbar-brand { font-weight:bold; font-size:1.5rem; }
+.nav-link { font-size:1.1rem; }
+.hero { background: linear-gradient(135deg,#f6d365,#fda085); color:white; }
+.section-title { font-weight:bold; margin-bottom:30px; color:#333; text-align:center; }
+.card { border-radius:15px; transition: transform 0.3s; cursor:pointer; }
+.card:hover { transform: scale(1.05); }
+.btn-primary { background: linear-gradient(45deg,#ff416c,#ff4b2b); border:none; }
+img { border:5px solid #fff; transition: transform 0.3s; cursor:pointer; }
+img:hover { transform: scale(1.05); }
+.counter { font-size:2rem; font-weight:bold; color:#ff4b2b; }
+footer { background: linear-gradient(90deg,#6a11cb,#2575fc); color:white; font-weight:bold; }
+</style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+  <div class="container">
+    <a class="navbar-brand">🌟 Omkar Singar 🌟</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#overview">📖 Overview</a></li>
+        <li class="nav-item"><a class="nav-link" href="#features">⚡ Features</a></li>
+        <li class="nav-item"><a class="nav-link" href="#screenshots">🖼 Screenshots</a></li>
+        <li class="nav-item"><a class="nav-link" href="#tech">🛠 Tech Stack</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">📬 Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero Section -->
+<section class="hero py-5 text-center">
+  <div class="container">
+    <h1 class="display-4">🎉 Event Management System 🎉</h1>
+    <p class="lead">Manage college events efficiently – Admins & Students friendly, fully responsive!</p>
+    <a href="#screenshots" class="btn btn-primary btn-lg mt-3">👀 View Project</a>
+  </div>
+</section>
+
+<!-- Counters -->
+<section class="py-5 bg-light text-center">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-md-3"><div class="counter" data-target="12">0</div><p>Events</p></div>
+      <div class="col-md-3"><div class="counter" data-target="150">0</div><p>Students</p></div>
+      <div class="col-md-3"><div class="counter" data-target="75">0</div><p>Certificates</p></div>
+      <div class="col-md-3"><div class="counter" data-target="300">0</div><p>Registrations</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- Overview -->
+<section id="overview" class="py-5">
+  <div class="container">
+    <h2 class="section-title">📖 Project Overview</h2>
+    <p>✨ This project allows admins to manage events, registrations, and certificates. Students can register for events and download certificates. Fully responsive, powered by PHP, MySQL, Bootstrap 5, and JavaScript.</p>
+  </div>
+</section>
+
+<!-- Features -->
+<section id="features" class="py-5 bg-light">
+  <div class="container">
+    <h2 class="section-title">⚡ Features</h2>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="card shadow p-3 text-center" style="background: linear-gradient(135deg,#ff9a9e,#fad0c4);">
+          <i class="fa-solid fa-user-gear fa-2x mb-2"></i>
+          <h5>Admin Panel</h5>
+          <p>Login, Dashboard, Add/View Events, Manage Registrations, Upload/Download Certificates.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card shadow p-3 text-center" style="background: linear-gradient(135deg,#a18cd1,#fbc2eb);">
+          <i class="fa-solid fa-user-graduate fa-2x mb-2"></i>
+          <h5>Student Panel</h5>
+          <p>Register for events, view registrations, download certificates easily.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card shadow p-3 text-center" style="background: linear-gradient(135deg,#f6d365,#fda085);">
+          <i class="fa-solid fa-star fa-2x mb-2"></i>
+          <h5>Extras</h5>
+          <p>Responsive design, dynamic counts, filter & print functionality, colorful UI.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Screenshots -->
+<section id="screenshots" class="py-5">
+  <div class="container">
+    <h2 class="section-title">🖼 Screenshots</h2>
+    <div class="row g-3">
+      <div class="col-md-4"><a href="screenshots/dashboard.png" class="glightbox"><img src="screenshots/dashboard.png" class="img-fluid rounded shadow" alt="Dashboard"></a></div>
+      <div class="col-md-4"><a href="screenshots/events.png" class="glightbox"><img src="screenshots/events.png" class="img-fluid rounded shadow" alt="Events"></a></div>
+      <div class="col-md-4"><a href="screenshots/registration.png" class="glightbox"><img src="screenshots/registration.png" class="img-fluid rounded shadow" alt="Registration"></a></div>
+    </div>
+  </div>
+</section>
+
+<!-- Tech Stack -->
+<section id="tech" class="py-5 bg-light">
+  <div class="container">
+    <h2 class="section-title">🛠 Technology Stack</h2>
+    <ul class="list-group list-group-flush">
+      <li class="list-group-item">💻 PHP – Server-side scripting</li>
+      <li class="list-group-item">🗄 MySQL – Database</li>
+      <li class="list-group-item">🎨 Bootstrap 5 – Responsive design</li>
+      <li class="list-group-item">🌐 HTML5, CSS3, JavaScript – Frontend</li>
+    </ul>
+  </div>
+</section>
+
+<!-- Contact -->
+<section id="contact" class="py-5">
+  <div class="container text-center">
+    <h2 class="section-title">📬 Contact Me</h2>
+    <p>✉ Email: omkarsingar47@example.com | 📞 Phone: 9011535514</p>
+    <p>🏫 College: Shri Sadguru Gangageer Maharaj Science, Gautam Arts & Sanjivani Commerce College, Kopargaon</p>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="py-3 text-white text-center">
+  &copy; 2026 🌟 Omkar Singar 🌟 | Event Management System Portfolio
+</footer>
+
+<!-- JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/glightbox/3.2.0/js/glightbox.min.js"></script>
+
+<script>
+// Smooth scroll for navbar
+document.querySelectorAll('.nav-link').forEach(link => {
+  link.addEventListener('click', e => {
+    e.preventDefault();
+    document.querySelector(link.getAttribute('href')).scrollIntoView({ behavior:'smooth' });
+  });
+});
+
+// GLightbox
+const lightbox = GLightbox({ selector: '.glightbox' });
+
+// Counter animation
+const counters = document.querySelectorAll('.counter');
+counters.forEach(counter => {
+  counter.innerText = '0';
+  const updateCounter = () => {
+    const target = +counter.getAttribute('data-target');
+    const count = +counter.innerText;
+    const increment = target / 100;
+    if(count < target) {
+      counter.innerText = Math.ceil(count + increment);
+      setTimeout(updateCounter, 30);
+    } else {
+      counter.innerText = target;
+    }
+  };
+  updateCounter();
+});
+</script>
+</body>
+</html>
